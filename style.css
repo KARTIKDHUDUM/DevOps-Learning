@@ -2,3 +2,29 @@ body {
     background-color: black;
     color: white;
 }
+
+.moving-text-container {
+    overflow: hidden;
+}
+
+.moving-text {
+    width: max-content;
+    animation: move-text 8s linear infinite;
+}
+
+@keyframes move-text {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100vw);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .moving-text {
+        animation: none;
+        margin-inline: auto;
+    }
+}
